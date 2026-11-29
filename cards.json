@@ -5,7 +5,7 @@
       "number": "130/128",
       "name": "Moltres",
       "topPick": true,
-      "availability": "gifter-bid",
+      "availability": "ordered",
       "price": 2.6496,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716219_in_1000x1000.jpg",
       "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716219_200w.jpg",
@@ -849,7 +849,7 @@
     }
   ],
   "total": 77,
-  "updatedAt": "2026-11-29T09:09:21.229Z",
-  "publishedAt": "2026-11-29T09:09:21.229Z",
+  "updatedAt": "2026-11-29T15:01:34.478Z",
+  "publishedAt": "2026-11-29T15:01:34.479Z",
   "version": "3.0.0"
 }
