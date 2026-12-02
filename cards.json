@@ -27,7 +27,7 @@
       "number": "138/128",
       "name": "Lycanroc",
       "topPick": true,
-      "availability": "available",
+      "availability": "gifter-purchased",
       "price": 1.15,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696685_in_1000x1000.jpg",
       "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696685_200w.jpg",
@@ -838,7 +838,7 @@
     }
   ],
   "total": 76,
-  "updatedAt": "2026-12-02T07:12:00.881Z",
-  "publishedAt": "2026-12-02T07:12:00.881Z",
+  "updatedAt": "2026-12-02T07:14:41.025Z",
+  "publishedAt": "2026-12-02T07:14:41.030Z",
   "version": "3.0.0"
 }
