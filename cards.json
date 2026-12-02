@@ -103,7 +103,7 @@
       "subset": "Numbered Secret Rare",
       "number": "156/128",
       "name": "Salamence ex",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 10.2704,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716233_in_1000x1000.jpg",
@@ -838,7 +838,7 @@
     }
   ],
   "total": 76,
-  "updatedAt": "2026-12-02T07:11:58.484Z",
-  "publishedAt": "2026-12-02T07:11:58.484Z",
+  "updatedAt": "2026-12-02T07:12:00.881Z",
+  "publishedAt": "2026-12-02T07:12:00.881Z",
   "version": "3.0.0"
 }
