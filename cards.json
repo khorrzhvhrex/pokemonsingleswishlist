@@ -37,7 +37,7 @@
       "subset": "Numbered Secret Rare",
       "number": "147/128",
       "name": "Fuecoco ex",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 10.8488,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716229_in_1000x1000.jpg",
@@ -838,7 +838,7 @@
     }
   ],
   "total": 76,
-  "updatedAt": "2026-12-02T07:10:52.719Z",
-  "publishedAt": "2026-12-02T07:10:52.719Z",
+  "updatedAt": "2026-12-02T07:11:55.819Z",
+  "publishedAt": "2026-12-02T07:11:55.819Z",
   "version": "3.0.0"
 }
