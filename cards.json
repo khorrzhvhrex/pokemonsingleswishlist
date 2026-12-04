@@ -2,17 +2,6 @@
   "cards": [
     {
       "subset": "Numbered Secret Rare",
-      "number": "130/128",
-      "name": "Moltres",
-      "topPick": false,
-      "availability": "gifter-purchased",
-      "price": 2.79,
-      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716219_in_1000x1000.jpg",
-      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716219_200w.jpg",
-      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=130%2F128%20Moltres%20Pokemon%2030th%20Celebration&_sop=15"
-    },
-    {
-      "subset": "Numbered Secret Rare",
       "number": "133/128",
       "name": "Zapdos",
       "topPick": false,
@@ -837,8 +826,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 76,
-  "updatedAt": "2026-12-03T09:10:04.095Z",
-  "publishedAt": "2026-12-03T09:10:04.095Z",
+  "total": 75,
+  "updatedAt": "2026-12-04T00:57:02.473Z",
+  "publishedAt": "2026-12-04T00:57:02.473Z",
   "version": "3.0.0"
 }
