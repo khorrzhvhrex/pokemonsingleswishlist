@@ -13,17 +13,6 @@
     },
     {
       "subset": "Numbered Secret Rare",
-      "number": "138/128",
-      "name": "Lycanroc",
-      "topPick": true,
-      "availability": "gifter-purchased",
-      "price": 0.84,
-      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696685_in_1000x1000.jpg",
-      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696685_200w.jpg",
-      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=138%2F128%20Lycanroc%20Pokemon%2030th%20Celebration&_sop=15"
-    },
-    {
-      "subset": "Numbered Secret Rare",
       "number": "147/128",
       "name": "Fuecoco ex",
       "topPick": true,
@@ -826,8 +815,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 75,
-  "updatedAt": "2026-12-05T09:09:20.139Z",
-  "publishedAt": "2026-12-05T09:09:20.139Z",
+  "total": 74,
+  "updatedAt": "2026-12-06T00:15:43.493Z",
+  "publishedAt": "2026-12-06T00:15:43.493Z",
   "version": "3.0.0"
 }
