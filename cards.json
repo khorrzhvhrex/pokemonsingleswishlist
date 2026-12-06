@@ -82,7 +82,7 @@
       "number": "156/128",
       "name": "Salamence ex",
       "topPick": true,
-      "availability": "available",
+      "availability": "gifter-bid",
       "price": 11.07,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716233_in_1000x1000.jpg",
       "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716233_200w.jpg",
@@ -816,7 +816,7 @@
     }
   ],
   "total": 74,
-  "updatedAt": "2026-12-06T00:19:49.031Z",
-  "publishedAt": "2026-12-06T00:19:49.031Z",
+  "updatedAt": "2026-12-06T00:20:08.669Z",
+  "publishedAt": "2026-12-06T00:20:08.669Z",
   "version": "3.0.0"
 }
