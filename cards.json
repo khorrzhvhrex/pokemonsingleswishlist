@@ -16,7 +16,7 @@
       "number": "147/128",
       "name": "Fuecoco ex",
       "topPick": true,
-      "availability": "gifter-bid",
+      "availability": "gifter-purchased",
       "price": 8.48,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716229_in_1000x1000.jpg",
       "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716229_200w.jpg",
@@ -816,7 +816,7 @@
     }
   ],
   "total": 74,
-  "updatedAt": "2026-12-09T09:10:48.036Z",
-  "publishedAt": "2026-12-09T09:10:48.036Z",
+  "updatedAt": "2026-12-09T22:00:38.282Z",
+  "publishedAt": "2026-12-09T22:00:38.282Z",
   "version": "3.0.0"
 }
