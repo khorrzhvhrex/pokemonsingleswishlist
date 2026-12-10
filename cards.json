@@ -2,17 +2,6 @@
   "cards": [
     {
       "subset": "Numbered Secret Rare",
-      "number": "133/128",
-      "name": "Zapdos",
-      "topPick": false,
-      "availability": "gifter-purchased",
-      "price": 1.9824,
-      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716221_in_1000x1000.jpg",
-      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716221_200w.jpg",
-      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=133%2F128%20Zapdos%20Pokemon%2030th%20Celebration&_sop=15"
-    },
-    {
-      "subset": "Numbered Secret Rare",
       "number": "147/128",
       "name": "Fuecoco ex",
       "topPick": true,
@@ -815,8 +804,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 74,
-  "updatedAt": "2026-12-09T22:00:38.282Z",
-  "publishedAt": "2026-12-09T22:00:38.282Z",
+  "total": 73,
+  "updatedAt": "2026-12-10T05:12:06.596Z",
+  "publishedAt": "2026-12-10T05:12:06.596Z",
   "version": "3.0.0"
 }
