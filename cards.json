@@ -46,17 +46,6 @@
     },
     {
       "subset": "Numbered Secret Rare",
-      "number": "155/128",
-      "name": "Jirachi ex",
-      "topPick": true,
-      "availability": "available",
-      "price": 28.87,
-      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716232_in_1000x1000.jpg",
-      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716232_200w.jpg",
-      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=155%2F128%20Jirachi%20ex%20Pokemon%2030th%20Celebration&_sop=15"
-    },
-    {
-      "subset": "Numbered Secret Rare",
       "number": "156/128",
       "name": "Salamence ex",
       "topPick": true,
@@ -793,8 +782,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 72,
-  "updatedAt": "2026-12-10T05:12:21.132Z",
-  "publishedAt": "2026-12-10T05:12:21.132Z",
+  "total": 71,
+  "updatedAt": "2026-12-10T05:12:23.190Z",
+  "publishedAt": "2026-12-10T05:12:23.190Z",
   "version": "3.0.0"
 }
