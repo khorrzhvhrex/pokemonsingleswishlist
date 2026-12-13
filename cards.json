@@ -70,7 +70,7 @@
       "subset": "Classic Collection",
       "number": "004",
       "name": "Charizard",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 117,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/714372_in_1000x1000.jpg",
@@ -125,7 +125,7 @@
       "subset": "Classic Collection",
       "number": "149",
       "name": "Lugia",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 127.33,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/714386_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:01:49.792Z",
-  "publishedAt": "2026-12-13T06:01:49.792Z",
+  "updatedAt": "2026-12-13T06:02:14.177Z",
+  "publishedAt": "2026-12-13T06:02:14.177Z",
   "version": "3.0.0"
 }
