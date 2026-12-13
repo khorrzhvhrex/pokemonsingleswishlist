@@ -213,7 +213,7 @@
       "subset": "Classic Collection",
       "number": "101",
       "name": "N",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 7.94,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716202_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:01:26.250Z",
-  "publishedAt": "2026-12-13T06:01:26.250Z",
+  "updatedAt": "2026-12-13T06:01:28.465Z",
+  "publishedAt": "2026-12-13T06:01:28.465Z",
   "version": "3.0.0"
 }
