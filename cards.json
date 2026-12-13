@@ -246,7 +246,7 @@
       "subset": "Classic Collection",
       "number": "033",
       "name": "Pikachu & Zekrom-GX",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 18.99,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/714373_in_1000x1000.jpg",
@@ -257,7 +257,7 @@
       "subset": "Classic Collection",
       "number": "138",
       "name": "Zacian V",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 4.52,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716209_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:01:32.465Z",
-  "publishedAt": "2026-12-13T06:01:32.465Z",
+  "updatedAt": "2026-12-13T06:01:34.261Z",
+  "publishedAt": "2026-12-13T06:01:34.261Z",
   "version": "3.0.0"
 }
