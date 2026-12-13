@@ -81,7 +81,7 @@
       "subset": "Classic Collection",
       "number": "018",
       "name": "Misty",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 3.05,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716159_in_1000x1000.jpg",
@@ -92,7 +92,7 @@
       "subset": "Classic Collection",
       "number": "069",
       "name": "Erika’s Jigglypuff",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 4.89,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716195_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:00:47.314Z",
-  "publishedAt": "2026-12-13T06:00:47.314Z",
+  "updatedAt": "2026-12-13T06:01:16.020Z",
+  "publishedAt": "2026-12-13T06:01:16.020Z",
   "version": "3.0.0"
 }
