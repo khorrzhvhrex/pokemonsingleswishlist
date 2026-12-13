@@ -235,7 +235,7 @@
       "subset": "Classic Collection",
       "number": "106",
       "name": "M Gardevoir-EX",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 7.94,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716204_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:01:30.444Z",
-  "publishedAt": "2026-12-13T06:01:30.444Z",
+  "updatedAt": "2026-12-13T06:01:32.465Z",
+  "publishedAt": "2026-12-13T06:01:32.465Z",
   "version": "3.0.0"
 }
