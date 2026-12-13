@@ -224,7 +224,7 @@
       "subset": "Classic Collection",
       "number": "011",
       "name": "Genesect-EX",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 4.97,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716158_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:01:28.465Z",
-  "publishedAt": "2026-12-13T06:01:28.465Z",
+  "updatedAt": "2026-12-13T06:01:30.444Z",
+  "publishedAt": "2026-12-13T06:01:30.444Z",
   "version": "3.0.0"
 }
