@@ -136,7 +136,7 @@
       "subset": "Classic Collection",
       "number": "005",
       "name": "Delcatty",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 1.52,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716156_in_1000x1000.jpg",
@@ -147,7 +147,7 @@
       "subset": "Classic Collection",
       "number": "019",
       "name": "Dark Tyranitar",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 6.45,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716160_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:01:19.457Z",
-  "publishedAt": "2026-12-13T06:01:19.457Z",
+  "updatedAt": "2026-12-13T06:01:22.413Z",
+  "publishedAt": "2026-12-13T06:01:22.413Z",
   "version": "3.0.0"
 }
