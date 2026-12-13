@@ -279,7 +279,7 @@
       "subset": "Classic Collection",
       "number": "114",
       "name": "Mew VMAX",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 15.2688,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716207_in_1000x1000.jpg",
@@ -290,7 +290,7 @@
       "subset": "Classic Collection",
       "number": "123",
       "name": "Arceus VSTAR",
-      "topPick": false,
+      "topPick": true,
       "availability": "available",
       "price": 5.73,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716208_in_1000x1000.jpg",
@@ -772,7 +772,7 @@
     }
   ],
   "total": 70,
-  "updatedAt": "2026-12-13T06:01:36.045Z",
-  "publishedAt": "2026-12-13T06:01:36.045Z",
+  "updatedAt": "2026-12-13T06:01:37.872Z",
+  "publishedAt": "2026-12-13T06:01:37.872Z",
   "version": "3.0.0"
 }
