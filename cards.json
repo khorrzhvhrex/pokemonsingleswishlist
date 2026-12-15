@@ -2,6 +2,28 @@
   "cards": [
     {
       "subset": "Numbered Secret Rare",
+      "number": "147/128",
+      "name": "Fuecoco ex",
+      "topPick": false,
+      "availability": "ordered",
+      "price": 8.62,
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716229_in_1000x1000.jpg",
+      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716229_200w.jpg",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=147%2F128%20Fuecoco%20ex%20Pokemon%2030th%20Celebration&_sop=15"
+    },
+    {
+      "subset": "Numbered Secret Rare",
+      "number": "149/128",
+      "name": "Pikachu ex (Day)",
+      "topPick": true,
+      "availability": "available",
+      "price": 34.28,
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712953_in_1000x1000.jpg",
+      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712953_200w.jpg",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=149%2F128%20Pikachu%20ex%20(Day)%20Pokemon%2030th%20Celebration&_sop=15"
+    },
+    {
+      "subset": "Numbered Secret Rare",
       "number": "151/128",
       "name": "Mewtwo ex",
       "topPick": true,
@@ -749,8 +771,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 68,
-  "updatedAt": "2026-12-15T05:09:39.967Z",
-  "publishedAt": "2026-12-15T05:09:39.967Z",
+  "total": 70,
+  "updatedAt": "2026-12-15T05:10:13.753Z",
+  "publishedAt": "2026-12-15T05:10:13.753Z",
   "version": "3.0.0"
 }
