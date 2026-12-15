@@ -2,17 +2,6 @@
   "cards": [
     {
       "subset": "Numbered Secret Rare",
-      "number": "151/128",
-      "name": "Mewtwo ex",
-      "topPick": true,
-      "availability": "available",
-      "price": 31.4,
-      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717603_in_1000x1000.jpg",
-      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717603_200w.jpg",
-      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=151%2F128%20Mewtwo%20ex%20Pokemon%2030th%20Celebration&_sop=15"
-    },
-    {
-      "subset": "Numbered Secret Rare",
       "number": "152/128",
       "name": "Mew ex",
       "topPick": true,
@@ -749,8 +738,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 68,
-  "updatedAt": "2026-12-15T05:10:16.421Z",
-  "publishedAt": "2026-12-15T05:10:16.421Z",
+  "total": 67,
+  "updatedAt": "2026-12-15T05:12:59.904Z",
+  "publishedAt": "2026-12-15T05:12:59.904Z",
   "version": "3.0.0"
 }
