@@ -16,7 +16,7 @@
       "number": "156/128",
       "name": "Salamence ex",
       "topPick": true,
-      "availability": "gifter-purchased",
+      "availability": "ordered",
       "price": 8.9756,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716233_in_1000x1000.jpg",
       "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716233_200w.jpg",
@@ -71,7 +71,7 @@
       "number": "025",
       "name": "Sneasel",
       "topPick": true,
-      "availability": "available",
+      "availability": "ordered",
       "price": 2.33,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716161_in_1000x1000.jpg",
       "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716161_200w.jpg",
@@ -104,7 +104,7 @@
       "number": "005",
       "name": "Delcatty",
       "topPick": true,
-      "availability": "available",
+      "availability": "ordered",
       "price": 1.82,
       "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716156_in_1000x1000.jpg",
       "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716156_200w.jpg",
@@ -739,7 +739,7 @@
     }
   ],
   "total": 67,
-  "updatedAt": "2026-12-16T09:09:18.708Z",
-  "publishedAt": "2026-12-16T09:09:18.708Z",
+  "updatedAt": "2026-12-16T13:15:01.991Z",
+  "publishedAt": "2026-12-16T13:15:01.991Z",
   "version": "3.0.0"
 }
