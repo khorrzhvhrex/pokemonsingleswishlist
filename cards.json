@@ -2,6 +2,17 @@
   "cards": [
     {
       "subset": "Numbered Secret Rare",
+      "number": "149/128",
+      "name": "Pikachu ex (Day)",
+      "topPick": true,
+      "availability": "available",
+      "price": 30.23,
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712953_in_1000x1000.jpg",
+      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712953_200w.jpg",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=149%2F128%20Pikachu%20ex%20(Day)%20Pokemon%2030th%20Celebration&_sop=15"
+    },
+    {
+      "subset": "Numbered Secret Rare",
       "number": "151/128",
       "name": "Mewtwo ex",
       "topPick": true,
@@ -716,8 +727,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 65,
-  "updatedAt": "2026-12-22T03:16:08.604Z",
-  "publishedAt": "2026-12-22T03:16:08.604Z",
+  "total": 66,
+  "updatedAt": "2026-12-22T03:16:33.397Z",
+  "publishedAt": "2026-12-22T03:16:33.397Z",
   "version": "3.0.0"
 }
