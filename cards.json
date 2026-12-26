@@ -673,17 +673,6 @@
     },
     {
       "subset": "Box Promos",
-      "number": "105",
-      "name": "Mew",
-      "topPick": false,
-      "availability": "available",
-      "price": 8.72,
-      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/713288_in_1000x1000.jpg",
-      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/713288_200w.jpg",
-      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=105%20Mew%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
-    },
-    {
-      "subset": "Box Promos",
       "number": "107",
       "name": "Pikachu ex (Day)",
       "topPick": false,
@@ -727,8 +716,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 66,
-  "updatedAt": "2026-12-25T09:09:19.816Z",
-  "publishedAt": "2026-12-25T09:09:19.816Z",
+  "total": 65,
+  "updatedAt": "2026-12-26T05:04:39.153Z",
+  "publishedAt": "2026-12-26T05:04:39.153Z",
   "version": "3.0.0"
 }
