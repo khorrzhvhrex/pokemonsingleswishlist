@@ -619,17 +619,6 @@
     {
       "subset": "Box Promos",
       "number": "101",
-      "name": "Nidorina",
-      "topPick": false,
-      "availability": "available",
-      "price": 1.53,
-      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/713260_in_1000x1000.jpg",
-      "imageFallbackUrl": "https://tcgplayer-cdn.tcgplayer.com/product/713260_200w.jpg",
-      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=101%20Nidorina%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
-    },
-    {
-      "subset": "Box Promos",
-      "number": "101",
       "name": "Nidorina (PC Stamp)",
       "topPick": false,
       "availability": "available",
@@ -716,8 +705,8 @@
       "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=110%20Umbreon%20ex%2030th%20Celebration%20Mega%20Evolution%20Promo&_sop=15"
     }
   ],
-  "total": 65,
-  "updatedAt": "2026-12-29T09:09:25.207Z",
-  "publishedAt": "2026-12-29T09:09:25.207Z",
+  "total": 64,
+  "updatedAt": "2026-12-30T06:32:29.278Z",
+  "publishedAt": "2026-12-30T06:32:29.278Z",
   "version": "3.0.0"
 }
